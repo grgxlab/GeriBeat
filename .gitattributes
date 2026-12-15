@@ -1,0 +1,2 @@
+*.js -linguist-generated linguist-detectable=true
+*.css -linguist-generated linguist-detectable=true
