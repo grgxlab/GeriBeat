@@ -1,4 +1,4 @@
-# Drum Lab
+# GeriBeat
 
 A minimal browser-based 16-step drum machine, exploring music technology, interaction design and real-time audio synthesis.
 
